@@ -1,48 +1,14 @@
 <div align="center">
-  <img src="assets/brand/banner.png" alt="HW-601 — HAWK WORKS twin to HW-600" width="100%">
+  <img src="assets/brand/banner.png" alt="HW-601 - archived HAWK WORKS redirect" width="100%">
 </div>
 
-# HW-601 — Twin to HW-600
+# HW-601 - moved into the HW-60X class repo
 
-**Repository status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been recovered yet.
+**This repository is archived.** The HW-601 record now lives in the airframe-class repo **[viterbo-hawkworks/hw-60x](https://github.com/viterbo-hawkworks/hw-60x)**. Each HAWK WORKS airframe class now has one repository, and individual aircraft live in folders inside it.
 
-| Quick facts | |
-|---|---|
-| Designation | HW-601 |
-| Propulsion | 6 props (hexacopter) |
-| Airframe class / unit | Class 0, unit 1 |
-| Role | Second class-0 6-prop aircraft; twin to HW-600 |
-| Built? | Yes |
-| Current condition / location | TBC — not yet inventoried |
-| Revival status | None recorded |
-| Related repos | `hw-600` (twin), `hw-602` (never-built class-0 sibling) |
-
-## What it was
-
-HW-601 was built as a **twin to HW-600** — the second unit in the class-0 six-prop series. Beyond that relationship, no details of its configuration, differences from HW-600, or history have been recorded yet.
-
-## Current condition and custody
-
-Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) and [where is everything](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/where-is-everything.md).
-
-## Open questions
-
-- Was HW-601 identical to HW-600 or did it have its own changes/improvements?
-- When was it built relative to HW-600, HW-400/401, HW-602, and HW-800?
-- Was it involved in the third-year HW-610/620/630 project, or kept as-is?
-- Where is it now and in what condition?
-
-## What should live in this repo once found
-
-- Photos, design files, BOM, reports/slides
-- Flight logs and autopilot configuration
-- Notes comparing it with HW-600
-
-## Sources
-
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
-
-[Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
+- **[HW-601 record](https://github.com/viterbo-hawkworks/hw-60x/tree/main/hw-601)** — everything specific to HW-601
+- **[HW-60X class repo](https://github.com/viterbo-hawkworks/hw-60x)** — class 0, 6-prop early hexacopters
+- **[Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md)** — all aircraft and their class repos
 
 ---
 
